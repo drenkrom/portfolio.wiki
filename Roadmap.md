@@ -1,6 +1,6 @@
-# Roadmap #
-## Timeline #
-## July 2015 #
+# Roadmap 
+## Timeline 
+## July 2015 
 ### Week 1 (29 June – 5 July)
 * Sketch a rough idea of the layout of the portfolio page template. 
 
@@ -12,7 +12,7 @@
 * Code HTML/CSS/Javascript for portfolio page template
 * Put Qrater content into the portfolio page template upon its completion
 
-### Week 4 (20 July – 26 July) #
+### Week 4 (20 July – 26 July) 
 * Evaluate and seek feedback on the first draft of the template.
 
 ###Week 5 (27 July – 2 August)
